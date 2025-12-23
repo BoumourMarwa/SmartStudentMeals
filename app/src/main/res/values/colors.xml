@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="splashBackground">#DC1719</color>
+    <color name="signupAccent">#FF6B5A</color>
+    <color name="pink_primary">
+        #FF1E5C</color>
+    <color name="pink_dark">
+        #FF2D6E</color>
+    <color name="white">#FFFFFF</color>
+    <color name="grey_text">#888888</color>
+    <color name="red_button">#E40F0F</color>
+    <color name="category_selected">#FF9EBC</color>
+    <color name="category_normal">#FFF0F0</color>
+    <color name="colorPrimary">
+        #E39AA8</color>
+    <color name="colorPrimaryDark">
+        #A866A8</color>
+    <color name="colorAccent">
+        #FF3333</color>
+    <color name="backgroundLight">
+        #F0F0F0</color>
+    <color name="backgroundPink">
+        #FFF0F0</color>
+    <color name="textDark">
+        #000000</color>
+    <color name="textGrey">
+        #888888</color>
+    <color name="textBrown">
+        #663333</color>
+    <color name="buttonPink">
+        #FFEBEB</color>
+    <color name="divider">
+        #DDDDDD</color>
+    <color name="black">
+        #000000</color>
+    <color name="lightGray">
+        #E0E0E0</color>
+    <color name="textHint">
+        #AAAAAA</color>
+</resources>

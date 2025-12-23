@@ -1,0 +1,9 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:shape="rectangle">
+    <solid android:color="@android:color/transparent" />
+    <stroke
+        android:width="2dp"
+        app:srcCompat="@drawable/beef_fried_rice"/> <!-- Choisis la couleur de la bordure ici -->
+    <corners android:radius="38dp"/> <!-- Optionnel : coins arrondis -->
+</shape>

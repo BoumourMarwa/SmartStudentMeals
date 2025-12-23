@@ -1,0 +1,84 @@
+{
+  "project_info": {
+    "project_number": "128443142301",
+    "project_id": "eatawayappfirebase",
+    "storage_bucket": "eatawayappfirebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:128443142301:android:b764c4033706586875c474",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "128443142301-sola9o29vpgsbt4jghhed93bhoeu2egi.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.myapplication",
+            "certificate_hash": "c0d440881c39cbd170b150e264d13667b6d4615e"
+          }
+        },
+        {
+          "client_id": "128443142301-6tmi2moqj3sce5s3hn6l6k5gjc0q341o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAb_YkXz0movMoYTI_ljRDF9JnjxV7chG8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "128443142301-6tmi2moqj3sce5s3hn6l6k5gjc0q341o.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:128443142301:android:1f0cf582a2478b4275c474",
+        "android_client_info": {
+          "package_name": "com.example.recipeapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "128443142301-rokiqkl9r0fkipld2vj9ai09m583i98i.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.recipeapp",
+            "certificate_hash": "72215d7e71c544b9ed484388ff9258942e802bc9"
+          }
+        },
+        {
+          "client_id": "128443142301-6tmi2moqj3sce5s3hn6l6k5gjc0q341o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAb_YkXz0movMoYTI_ljRDF9JnjxV7chG8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "128443142301-6tmi2moqj3sce5s3hn6l6k5gjc0q341o.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

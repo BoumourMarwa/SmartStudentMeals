@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecipeApp</string>
+    <string name="food_krust">Food Krust</string>
+    <string name="welcome_to_warachow">Welcome to Warachow</string>
+    <string name="order_description">Order your favorite meal from our extensive menu and enjoy the delicious food delivered to your doorstep</string>
+    <string name="chef_hat_icon">Chef hat icon</string>
+    <string name="food_image">Food image</string>
+    <string name="next_button">Next button</string>
+    <string name="background_food_image">Background food image</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login_button">Eat Away!</string>
+    <string name="sign_in_with">Sign in with</string>
+    <string name="google_sign_in">Google sign in</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="menu_gallery" />
+    <string name="menu_slideshow" />
+    <string name="menu_home" />
+    <string name="action_settings" />
+    <string name="confirm_password">Confirm Password</string>
+    <string name="never_hungry_again">Never Hungry Again!</string>
+
+
+   <string name="food_background">Arrière-plan nourriture</string>
+
+    <string name="default_web_client_id">128443142301-6tmi2moqj3sce5s3hn6l6k5gjc0q341o.apps.googleusercontent.com</string>
+    <string name="eat">Eat Away!</string>
+    <string name="add_recipe">Add Recipe</string>
+    <string name="publish">Publish</string>
+    <string name="delete">Delete</string>
+    <string name="nom">Name</string>
+    <string name="type_de_repas">Meal Type</string>
+    <string name="description">Description</string>
+    <string name="lien_video">Video Link</string>
+    <string name="ingrédients">Ingredients</string>
+    <string name="exemple">Example: 2 eggs, 1/2 cup of milk</string>
+    <string name="import_image">Import an image of the meal you want to add</string>
+    <string name="choose_video">Choose a YouTube video</string>
+</resources>
